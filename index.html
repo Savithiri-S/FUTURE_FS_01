@@ -2,41 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Savithiri | Portfolio</title>
+    <title>Savithiri | Full Stack Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Savithiri - Full Stack Developer Portfolio">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Hi, I'm Savithiri👋</h1>
-        <p>Aspiring Full Stack Developer</p>
-    </header>
+<canvas id="particles"></canvas>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am currently doing Full Stack Web Development Internship at Future Interns.</p>
-    </section>
+<nav>
+    <div class="logo">Savithiri</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-        </ul>
-    </section>
+<section id="home" class="hero">
+    <h1>Hi, I'm <span>Savithiri</span></h1>
+    <h2><span id="typing"></span></h2>
 
-    <section id="projects">
-        <h2>Projects</h2>
-        <p>Smart IV Monitoring System (Ongoing)</p>
-    </section>
+    <div class="buttons">
+        <a href="https://github.com/savithiri-s" target="_blank" class="btn">GitHub</a>
+        <a href="https://www.linkedin.com/in/savithiri-s" target="_blank" class="btn outline">LinkedIn</a>
+    </div>
+</section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: yourmail@gmail.com</p>
-    </section>
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Passionate Full Stack Developer focused on building responsive,
+        modern and real-world web applications. I love solving problems
+        and creating engaging user experiences.
+    </p>
 
-    <script src="script.js"></script>
+    <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Git & GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="project-grid">
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Modern responsive personal branding website.</p>
+        </div>
+
+        <div class="card">
+            <h3>Smart IV Monitoring System</h3>
+            <p>IoT-based healthcare safety monitoring solution.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Let's Connect</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Savithiri | Built with Passion 🚀</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
